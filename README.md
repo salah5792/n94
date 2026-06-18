@@ -1,4 +1,3 @@
-[index.html](https://github.com/user-attachments/files/29073686/index.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,7 +13,6 @@ body{
     color:#333;
 }
 
-/* Header */
 header{
     background:#6f4e37;
     color:white;
@@ -32,7 +30,6 @@ header p{
     font-size:1.2rem;
 }
 
-/* Sections */
 section{
     padding:40px 20px;
     text-align:center;
@@ -43,7 +40,6 @@ section{
     margin:auto;
 }
 
-/* Box style */
 .box{
     background:white;
     padding:20px;
@@ -54,13 +50,11 @@ section{
     box-shadow:0 4px 10px rgba(0,0,0,0.1);
 }
 
-/* Contact */
 .contact{
     background:#6f4e37;
     color:white;
 }
 
-/* Footer */
 footer{
     background:#3b2a1f;
     color:white;
@@ -68,7 +62,6 @@ footer{
     padding:10px;
 }
 </style>
-
 </head>
 
 <body>
@@ -101,7 +94,7 @@ footer{
 </section>
 
 <footer>
-    <p>© 2026 Noor. All rights reserved.</p>
+    © 2026 Noor. All rights reserved.
 </footer>
 
 </body>
